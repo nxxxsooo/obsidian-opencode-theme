@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nxxxsooo/obsidian-opencode-theme/releases/latest"><img src="https://img.shields.io/github/v/release/nxxxsooo/obsidian-opencode-theme?style=flat-square&color=8a6cc4&label=Version" alt="Version" /></a>
+  <a href="https://github.com/nxxxsooo/obsidian-opencode-theme/releases/latest"><img src="https://img.shields.io/github/v/release/nxxxsooo/obsidian-opencode-theme?style=flat-square&color=9d7cd8&label=Version" alt="Version" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/nxxxsooo/obsidian-opencode-theme?style=flat-square&color=5fd4bb" alt="License" /></a>
   <a href="https://github.com/nxxxsooo/obsidian-opencode-theme/stargazers"><img src="https://img.shields.io/github/stars/nxxxsooo/obsidian-opencode-theme?style=flat-square&color=f0a830" alt="Stars" /></a>
   <img src="https://img.shields.io/badge/Obsidian-Compatible-d19af8?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian Compatible" />
@@ -30,14 +30,17 @@ OpenCode Theme brings the terminal to your vault — deep blacks, precise contra
 
 | | Element | Hex | Role |
 |---|---------|-----|------|
-| 🟣 | **Primary** | `#8a6cc4` | Accent, links, interactive |
-| 🟪 | **Secondary** | `#d19af8` | Headings, keywords, emphasis |
-| 🟢 | **Success** | `#5fd4bb` | Tags, properties, strings |
-| 🟡 | **Warning** | `#f0a830` | Bold text, highlights |
-| 🔴 | **Error** | `#ff8299` | Errors, deletions |
-| 🔵 | **Info** | `#7aa2f7` | Selections, focused states |
-| ⬛ | **Background** | `#0d1117` | Deep black base |
-| ⬜ | **Text** | `#f0f6fc` | High contrast foreground |
+| 🟠 | **Primary / Cursor** | `#fab283` | Links, cursor, primary actions |
+| 🟣 | **Accent** | `#9d7cd8` | Headings, keywords |
+| 🔵 | **Secondary** | `#5c9cf5` | Lists, focused states |
+| 🟢 | **Green** | `#7fd88f` | Strings, success |
+| 🟡 | **Yellow** | `#e5c07b` | Emphasis, warnings |
+| 🟠 | **Orange** | `#f5a742` | Strong text, numbers |
+| 🔴 | **Red** | `#e06c75` | Errors, deletions |
+| 🩵 | **Cyan** | `#56b6c2` | Operators, tags, info |
+| ⬛ | **Background** | `#0a0a0a` | Deep black base |
+| ◼️ | **Panel** | `#141414` | Secondary surfaces |
+| ⬜ | **Text** | `#eeeeee` | High contrast foreground |
 
 ---
 
@@ -47,13 +50,10 @@ OpenCode Theme brings the terminal to your vault — deep blacks, precise contra
 Color scheme derived from OpenCode/Ghostty terminal — feels native to developers.
 
 #### 👁️ High Contrast
-`#f0f6fc` on `#0d1117` — optimized for readability in dark environments.
+`#eeeeee` on `#0a0a0a` — optimized for readability in dark environments.
 
 #### 🔤 Font Smoothing
 Antialiased rendering with `text-stroke` thickening for crisp text on Retina displays.
-
-#### 🎨 Accent Customizable
-Override the purple accent via **Settings → Appearance → Accent Color**.
 
 #### 📝 Syntax Highlighting
 Complete token coverage — keywords, strings, functions, properties, operators all precisely colored.
@@ -96,7 +96,6 @@ All Obsidian callout types styled with theme-consistent colors.
 | **Interface Font** | PingFang SC / SF Pro Text |
 | **Text Font** | PingFang SC |
 | **Monospace Font** | JetBrains Mono |
-| **Accent Color** | `#8a6cc4` |
 
 ---
 

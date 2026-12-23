@@ -651,3 +651,24 @@ body {
 .markdown-source-view.mod-cm6 .cm-contentContainer {
   max-width: 100% !important;
 }
+
+/* Property names are inputs too; keep them borderless */
+.theme-dark .metadata-container input.metadata-property-key-input {
+  background-color: transparent;
+  border: none;
+}
+
+/* Tags: same color in reading view and live preview */
+.theme-dark a.tag,
+.theme-dark .cm-s-obsidian span.cm-hashtag {
+  color: var(--tag-color);
+}
+
+.theme-dark a.tag:hover,
+.theme-dark .cm-s-obsidian span.cm-hashtag:hover {
+  color: var(--tag-color-hover);
+}
+
+.theme-dark .cm-s-obsidian span.cm-inline-code {
+  color: var(--inline-code-color);
+}
